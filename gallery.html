@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Omega optimists</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Upload</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+            </div>
+            <div class="nav-image-section">
+                <div class="image-placeholder" id="navImage">
+                    <span class="placeholder-text">No image</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="gallery-container">
+            <h1>Image Gallery</h1>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Images will be dynamically inserted here -->
+            </div>
+            <div class="empty-gallery" id="emptyGallery" style="display: none;">
+                <div class="empty-gallery-icon">🖼️</div>
+                <p>No images in gallery yet</p>
+                <a href="index.html">Upload your first image</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Image Modal -->
+    <div class="image-modal" id="imageModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img class="modal-image" id="modalImage" alt="Full size image">
+        <div class="modal-nav">
+            <button class="modal-prev" id="modalPrev">&#8249;</button>
+            <button class="modal-next" id="modalNext">&#8250;</button>
+        </div>
+    </div>
+
+    <script src="gallery.js"></script>
+</body>
+</html>
+

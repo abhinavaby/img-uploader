@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Uploader</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Omega optimists</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Upload</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+            </div>
+            <div class="nav-image-section">
+                <div class="image-placeholder" id="navImage">
+                    <span class="placeholder-text">No image</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="upload-container">
+            <h1>Upload Your Image</h1>
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📷</div>
+                <p class="upload-text">Drag and drop your image here</p>
+                <p class="upload-subtext">or</p>
+                <label for="fileInput" class="upload-button">Choose File</label>
+                <input type="file" id="fileInput" accept="image/*" hidden>
+            </div>
+            <div class="preview-container" id="previewContainer" style="display: none;">
+                <h3>Preview:</h3>
+                <img id="previewImage" alt="Preview">
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
